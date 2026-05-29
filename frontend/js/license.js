@@ -1,0 +1,1 @@
+// ===== License Activation / Authorization Management =====
